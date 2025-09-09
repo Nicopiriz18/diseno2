@@ -1,0 +1,6 @@
+@Parque.WebApi_HostAddress = http://localhost:5268
+
+GET {{Parque.WebApi_HostAddress}}/api/usuarios/
+Accept: application/json
+
+###

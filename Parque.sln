@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Parque.WebApi", "Parque.WebApi\Parque.WebApi.csproj", "{27C511D0-6E4E-499C-9ADB-F1EF30F58535}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Parque.WebApi.Tests", "Parque.WebApi.Tests\Parque.WebApi.Tests.csproj", "{1E99D84E-C812-439F-8A59-D9D5BD88AFCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27C511D0-6E4E-499C-9ADB-F1EF30F58535}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27C511D0-6E4E-499C-9ADB-F1EF30F58535}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27C511D0-6E4E-499C-9ADB-F1EF30F58535}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27C511D0-6E4E-499C-9ADB-F1EF30F58535}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E99D84E-C812-439F-8A59-D9D5BD88AFCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E99D84E-C812-439F-8A59-D9D5BD88AFCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E99D84E-C812-439F-8A59-D9D5BD88AFCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E99D84E-C812-439F-8A59-D9D5BD88AFCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
