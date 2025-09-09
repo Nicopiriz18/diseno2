@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Parque.WebApi.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a0e2c026e6f883ebcf9893636a75624668ae015")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1963d980320e9be0856894edaa6294dea0653f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Parque.WebApi.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Parque.WebApi.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

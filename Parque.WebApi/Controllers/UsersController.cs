@@ -21,6 +21,18 @@ namespace MyApp.Namespace
             var users = _service.GetAll();
             return Ok(users);
         }
-        
+
+        [HttpGet("{id}")]
+        public IActionResult GetById(int id)
+        {
+            var user = _service.GetById(id);
+            if (user == null)
+            {
+                return NotFound();
+            }
+
+            return Ok(user);
+        }
+
     }
 }

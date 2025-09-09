@@ -6,4 +6,9 @@ public interface IUserService
     {
         throw new NotImplementedException();
     }
+
+    User GetById(int i)
+    {
+        throw new NotImplementedException();
+    }
 }
